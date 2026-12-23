@@ -1,25 +1,25 @@
 class Trustssh < Formula
   desc "SSH login broker for short-lived OpenSSH user certificates using AWS Cognito and Lambda"
   homepage "https://github.com/nikon-63/TrustSSH"
-  version "1.3.0"
+  version "1.4.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nikon-63/TrustSSH/releases/download/1.3.0/trustssh_Darwin_arm64.tar.gz"
-      sha256 "986eaab6cff8dee855197b11eb4da50b4a70cb88da0f92d7a9474356a9ac14ed"
+      url "https://github.com/nikon-63/TrustSSH/releases/download/1.4.0/trustssh_Darwin_arm64.tar.gz"
+      sha256 "357dc6f1e7d7ccbff27a31576ec48557bfed5815a05371d9c2dbc0ee24fa1d7c"
     else
-      url "https://github.com/nikon-63/TrustSSH/releases/download/1.3.0/trustssh_Darwin_x86_64.tar.gz"
-      sha256 "ae695bbe449b8bd6b010522a614ef0888c410986712df7b01fdf43cbc376db1b"
+      url "https://github.com/nikon-63/TrustSSH/releases/download/1.4.0/trustssh_Darwin_x86_64.tar.gz"
+      sha256 "d4fedb3e12320f40263324550fcaf090a947fc8ea3d47d717e1f8c0b51db0db7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/nikon-63/TrustSSH/releases/download/1.3.0/trustssh_Linux_arm64.tar.gz"
-      sha256 "7a78f99cd4959d912d6043fd577799b2ac6c66fd8149335a194cee9687a3b7ac"
+      url "https://github.com/nikon-63/TrustSSH/releases/download/1.4.0/trustssh_Linux_arm64.tar.gz"
+      sha256 "276da36e6f08f9f31741adb4ca1f455cbc45d7b4a5729facbd3e5207a14b4dc8"
     else
-      url "https://github.com/nikon-63/TrustSSH/releases/download/1.3.0/trustssh_Linux_x86_64.tar.gz"
-      sha256 "b378236f08861c4463dd8823f4459d587a58a62a353c6971042ccb4076d2b3c0"
+      url "https://github.com/nikon-63/TrustSSH/releases/download/1.4.0/trustssh_Linux_x86_64.tar.gz"
+      sha256 "16213930e7b3f9ac6019b34efce0116dbec988d8d99c8b6711a048425b103d24"
     end
   end
 
